@@ -4,7 +4,7 @@
     box-sizing:border-box ;
 }
 html{
-    overflow: hidden;
+    
     scroll-padding-top:80px ;
     scroll-behavior: smooth;
 }
@@ -157,6 +157,7 @@ html{
     box-sizing: cover;
     color:transparent;
     background-clip: text;
+    padding: 20px;
 
 }
 
@@ -168,6 +169,7 @@ html{
     align-items: center;
     justify-content:start;
     gap:10px;
+    padding: 20px;
 }
 .card-container .card{
     width:25%;
@@ -201,6 +203,7 @@ html{
     align-items: center;
     font-size: 30px;
     color:rgb(55, 255, 0);
+    padding: 20px;
     
     
 }
@@ -216,6 +219,7 @@ html{
     align-items: center;
     justify-content:start;
     gap:50px;
+    padding: 20px;
 
 }
 .card-container1 .card1{
@@ -247,6 +251,7 @@ html{
     display: flex;
     align-items: center;
     justify-content: center;
+    margin-top: 10px;
 }
 .container1 .card-container1 .card1 .logo i{
     font-size: 5em;
@@ -270,11 +275,12 @@ html{
     width: 50%;
     height: 250px;
     padding: 10px 10px;
+    border-radius: 50px;
 }
 .about-container .box1 .details{
     text-align: justify;
-    gap: 10px;
-    line-height:30px;
+    
+    line-height:18px;
     padding: 10px 10px;
 }
 .last-one{
